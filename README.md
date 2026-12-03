@@ -7,8 +7,6 @@ and a growing pile of automation and AI tooling in between.
 
 <sub>
 <img src="https://img.shields.io/github/followers/ScholarReed?style=flat-square&labelColor=161b22&color=2f81f7&label=followers" alt="Followers" />
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=ScholarReed&style=flat-square&color=2f81f7&label=views" alt="Profile views" />
 </sub>
 
 </div>

@@ -1,135 +1,91 @@
 <div align="center">
 
-<!-- Dynamic Typing SVG Header -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=2F81F7&center=true&vCenter=true&random=false&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+sortbyiky;Full-Stack+Developer;Java+%2B+Spring+Boot+%2B+Vue3;Building+Tools+That+Matter)](https://git.io/typing-svg)
+# Scholar Reed
 
-<!-- Profile Views Counter -->
-![Profile Views](https://komarev.com/ghpvc/?username=sortbyiky&color=blueviolet&style=flat-square&label=Profile+Views)
-[![GitHub followers](https://img.shields.io/github/followers/sortbyiky?label=Followers&style=social)](https://github.com/sortbyiky?tab=followers)
+**Full-stack developer.** Java / Spring Boot on the back, Vue 3 / TypeScript on the front,
+and a growing pile of automation and AI tooling in between.
+
+<sub>
+<img src="https://img.shields.io/github/followers/ScholarReed?style=flat-square&labelColor=161b22&color=2f81f7&label=followers" alt="Followers" />
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=ScholarReed&style=flat-square&color=2f81f7&label=views" alt="Profile views" />
+</sub>
 
 </div>
 
----
+<br />
 
-## About Me
+## What I work on
 
-```yaml
-name: sortbyiky
-located_in: China
-current_focus: Full-Stack Development
-interests:
-  - Backend Architecture (Java/Spring Boot)
-  - Frontend Engineering (Vue3/TypeScript)
-  - DevOps & Automation
-  - Open Source Tools
-currently_learning:
-  - Cloud Native Technologies
-  - AI-Assisted Development
-hobbies:
-  - Building Developer Tools
-  - English Learning Apps
-  - Workflow Automation
-```
+I build the unglamorous half of products: authentication and authorization, admin panels,
+API gateways, and the scripts that keep all of it running without me. Most of what is public
+here started as something I needed myself and then turned out to be worth cleaning up.
 
-- **Backend**: Java / Spring Boot / MyBatis-Plus / Spring Security
-- **Frontend**: Vue 3 / TypeScript / Vite / Element Plus
-- **Database**: MySQL / Redis / PostgreSQL
-- **DevOps**: Docker / GitHub Actions / Linux
-- **Currently Building**: Developer productivity tools & AI API Gateway
+| Area | What that means in practice |
+|---|---|
+| **Backend** | Spring Boot services, JWT auth, MyBatis-Plus, request/response interception and audit logging |
+| **Frontend** | Vue 3 with `script setup`, TypeScript, Vite, Element Plus admin UIs |
+| **Platform** | Docker Compose deployments, GitHub Actions, Linux hosts, reverse proxies |
+| **AI tooling** | LLM gateways and request monitoring — cost tracking, stream aggregation, alerting |
+| **Learning tools** | Phonetics, vocabulary and typing drills for English learners |
 
----
+## Stack
 
-## Tech Stack
+**Backend**
+
+![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-161b22?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-161b22?style=flat-square&logo=springsecurity&logoColor=white)
+![MyBatis](https://img.shields.io/badge/MyBatis-161b22?style=flat-square&logo=mybatis&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET%208-161b22?style=flat-square&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=white)
+
+**Frontend**
+
+![Vue](https://img.shields.io/badge/Vue%203-161b22?style=flat-square&logo=vuedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-161b22?style=flat-square&logo=vite&logoColor=white)
+![Element Plus](https://img.shields.io/badge/Element%20Plus-161b22?style=flat-square&logo=element&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Data & platform**
+
+![MySQL](https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-161b22?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=white)
+
+## Selected work
 
 <div align="center">
 
-### Backend
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=spring-security&logoColor=white)
-![MyBatis](https://img.shields.io/badge/MyBatis-000000?style=for-the-badge&logo=mybatis&logoColor=white)
+[![llm-logger](https://github-readme-stats.vercel.app/api/pin/?username=ScholarReed&repo=llm-logger&bg_color=00000000&title_color=2f81f7&text_color=8b949e&icon_color=2f81f7&hide_border=true)](https://github.com/ScholarReed/llm-logger)
+[![english-phonetic-alphabet](https://github-readme-stats.vercel.app/api/pin/?username=ScholarReed&repo=english-phonetic-alphabet&bg_color=00000000&title_color=2f81f7&text_color=8b949e&icon_color=2f81f7&hide_border=true)](https://github.com/ScholarReed/english-phonetic-alphabet)
 
-### Frontend
-![Vue.js](https://img.shields.io/badge/Vue.js_3-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### Database & Cache
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### DevOps & Tools
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+[![spring-security-demo](https://github-readme-stats.vercel.app/api/pin/?username=ScholarReed&repo=spring-security-demo&bg_color=00000000&title_color=2f81f7&text_color=8b949e&icon_color=2f81f7&hide_border=true)](https://github.com/ScholarReed/spring-security-demo)
+[![keyboard-learner](https://github-readme-stats.vercel.app/api/pin/?username=ScholarReed&repo=keyboard-learner&bg_color=00000000&title_color=2f81f7&text_color=8b949e&icon_color=2f81f7&hide_border=true)](https://github.com/ScholarReed/keyboard-learner)
 
 </div>
 
----
+- **llm-logger** — real-time monitoring for LLM traffic: cost tracking, stream aggregation, alerts.
+- **english-phonetic-alphabet** — an online reference for English phonetics and pronunciation.
+- **spring-security-demo** — a complete Spring Boot 3 + JWT authentication and authorization reference.
+- **keyboard-learner** — vocabulary and muscle-memory drills for people who type all day.
 
-## GitHub Stats
+## Activity
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sortbyiky&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sortbyiky&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ScholarReed&show_icons=true&include_all_commits=true&count_private=true&bg_color=00000000&title_color=2f81f7&text_color=8b949e&icon_color=2f81f7&hide_border=true" />
+  <img height="170" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ScholarReed&layout=compact&langs_count=8&bg_color=00000000&title_color=2f81f7&text_color=8b949e&hide_border=true" />
 </div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sortbyiky&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</div>
-
-<!-- GitHub Activity Graph -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sortbyiky&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph"/>
-</div>
-
----
-
-## Featured Projects
-
-<div align="center">
-
-[![gcli2api-helper](https://github-readme-stats.vercel.app/api/pin/?username=sortbyiky&repo=gcli2api-helper&theme=tokyonight&hide_border=true)](https://github.com/sortbyiky/gcli2api-helper)
-[![spring-security-demo](https://github-readme-stats.vercel.app/api/pin/?username=sortbyiky&repo=spring-security-demo&theme=tokyonight&hide_border=true)](https://github.com/sortbyiky/spring-security-demo)
-
-[![Controller-LogInterupt](https://github-readme-stats.vercel.app/api/pin/?username=sortbyiky&repo=Controller-LogInterupt&theme=tokyonight&hide_border=true)](https://github.com/sortbyiky/Controller-LogInterupt)
-[![keyboard-learner](https://github-readme-stats.vercel.app/api/pin/?username=sortbyiky&repo=keyboard-learner&theme=tokyonight&hide_border=true)](https://github.com/sortbyiky/keyboard-learner)
-
-</div>
-
----
-
-## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#270](https://github.com/su-kaka/gcli2api/pull/270) in [su-kaka/gcli2api](https://github.com/su-kaka/gcli2api)
-2. 💪 Opened PR [#262](https://github.com/su-kaka/gcli2api/pull/262) in [su-kaka/gcli2api](https://github.com/su-kaka/gcli2api)
-3. ❗ Opened issue [#936](https://github.com/router-for-me/CLIProxyAPI/issues/936) in [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)
-4. ❗ Opened issue [#23](https://github.com/CooperJiang/coding-tool/issues/23) in [CooperJiang/coding-tool](https://github.com/CooperJiang/coding-tool)
-5. 🗣 Commented on [#21](https://github.com/CooperJiang/coding-tool/issues/21#issuecomment-3667433216) in [CooperJiang/coding-tool](https://github.com/CooperJiang/coding-tool)
 <!--END_SECTION:activity-->
 
----
-
-## Connect With Me
+<br />
 
 <div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sortbyiky)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wuyimin183@gmail.com)
-[![API Gateway](https://img.shields.io/badge/AI_API_Gateway-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)](https://api.wym123.cn)
-
-</div>
-
----
-
-<div align="center">
-
-### Show some love by starring repositories you find useful!
-
-![Snake animation](https://raw.githubusercontent.com/sortbyiky/sortbyiky/output/github-contribution-grid-snake-dark.svg)
-
+  <img alt="Contribution graph as a snake" src="https://raw.githubusercontent.com/ScholarReed/ScholarReed/output/github-contribution-grid-snake-dark.svg" />
 </div>

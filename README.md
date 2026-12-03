@@ -59,20 +59,13 @@ here started as something I needed myself and then turned out to be worth cleani
 
 ## Selected work
 
-<div align="center">
-
-[![llm-logger](https://github-readme-stats.vercel.app/api/pin/?username=ScholarReed&repo=llm-logger&bg_color=00000000&title_color=2f81f7&text_color=8b949e&icon_color=2f81f7&hide_border=true)](https://github.com/ScholarReed/llm-logger)
-[![english-phonetic-alphabet](https://github-readme-stats.vercel.app/api/pin/?username=ScholarReed&repo=english-phonetic-alphabet&bg_color=00000000&title_color=2f81f7&text_color=8b949e&icon_color=2f81f7&hide_border=true)](https://github.com/ScholarReed/english-phonetic-alphabet)
-
-[![spring-security-demo](https://github-readme-stats.vercel.app/api/pin/?username=ScholarReed&repo=spring-security-demo&bg_color=00000000&title_color=2f81f7&text_color=8b949e&icon_color=2f81f7&hide_border=true)](https://github.com/ScholarReed/spring-security-demo)
-[![keyboard-learner](https://github-readme-stats.vercel.app/api/pin/?username=ScholarReed&repo=keyboard-learner&bg_color=00000000&title_color=2f81f7&text_color=8b949e&icon_color=2f81f7&hide_border=true)](https://github.com/ScholarReed/keyboard-learner)
-
-</div>
-
-- **llm-logger** — real-time monitoring for LLM traffic: cost tracking, stream aggregation, alerts.
-- **english-phonetic-alphabet** — an online reference for English phonetics and pronunciation.
-- **spring-security-demo** — a complete Spring Boot 3 + JWT authentication and authorization reference.
-- **keyboard-learner** — vocabulary and muscle-memory drills for people who type all day.
+| Project | | |
+|---|---|---|
+| **[llm-logger](https://github.com/ScholarReed/llm-logger)** | Real-time monitoring for LLM traffic — cost tracking, stream aggregation, alerts. | ![stars](https://img.shields.io/github/stars/ScholarReed/llm-logger?style=flat-square&labelColor=161b22&color=2f81f7&label=) |
+| **[english-phonetic-alphabet](https://github.com/ScholarReed/english-phonetic-alphabet)** | An online reference for English phonetics and pronunciation. | ![stars](https://img.shields.io/github/stars/ScholarReed/english-phonetic-alphabet?style=flat-square&labelColor=161b22&color=2f81f7&label=) |
+| **[spring-security-demo](https://github.com/ScholarReed/spring-security-demo)** | A complete Spring Boot 3 + JWT authentication and authorization reference. | ![stars](https://img.shields.io/github/stars/ScholarReed/spring-security-demo?style=flat-square&labelColor=161b22&color=2f81f7&label=) |
+| **[keyboard-learner](https://github.com/ScholarReed/keyboard-learner)** | Vocabulary and muscle-memory drills for people who type all day. | ![stars](https://img.shields.io/github/stars/ScholarReed/keyboard-learner?style=flat-square&labelColor=161b22&color=2f81f7&label=) |
+| **[chain-monitor](https://github.com/ScholarReed/chain-monitor)** | Traces an AI request end to end across the gateways it passes through. | ![stars](https://img.shields.io/github/stars/ScholarReed/chain-monitor?style=flat-square&labelColor=161b22&color=2f81f7&label=) |
 
 ## Activity
 
@@ -87,5 +80,8 @@ here started as something I needed myself and then turned out to be worth cleani
 <br />
 
 <div align="center">
-  <img alt="Contribution graph as a snake" src="https://raw.githubusercontent.com/ScholarReed/ScholarReed/output/github-contribution-grid-snake-dark.svg" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ScholarReed/ScholarReed/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Contribution graph as a snake" src="https://raw.githubusercontent.com/ScholarReed/ScholarReed/output/github-contribution-grid-snake.svg" />
+  </picture>
 </div>

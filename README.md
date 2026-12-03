@@ -57,27 +57,10 @@ here started as something I needed myself and then turned out to be worth cleani
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-161b22?style=flat-square&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=white)
 
-## Selected work
-
-| Project | | |
-|---|---|---|
-| **[llm-logger](https://github.com/ScholarReed/llm-logger)** | Real-time monitoring for LLM traffic — cost tracking, stream aggregation, alerts. | ![stars](https://img.shields.io/github/stars/ScholarReed/llm-logger?style=flat-square&labelColor=161b22&color=2f81f7&label=) |
-| **[english-phonetic-alphabet](https://github.com/ScholarReed/english-phonetic-alphabet)** | An online reference for English phonetics and pronunciation. | ![stars](https://img.shields.io/github/stars/ScholarReed/english-phonetic-alphabet?style=flat-square&labelColor=161b22&color=2f81f7&label=) |
-| **[spring-security-demo](https://github.com/ScholarReed/spring-security-demo)** | A complete Spring Boot 3 + JWT authentication and authorization reference. | ![stars](https://img.shields.io/github/stars/ScholarReed/spring-security-demo?style=flat-square&labelColor=161b22&color=2f81f7&label=) |
-| **[keyboard-learner](https://github.com/ScholarReed/keyboard-learner)** | Vocabulary and muscle-memory drills for people who type all day. | ![stars](https://img.shields.io/github/stars/ScholarReed/keyboard-learner?style=flat-square&labelColor=161b22&color=2f81f7&label=) |
-| **[chain-monitor](https://github.com/ScholarReed/chain-monitor)** | Traces an AI request end to end across the gateways it passes through. | ![stars](https://img.shields.io/github/stars/ScholarReed/chain-monitor?style=flat-square&labelColor=161b22&color=2f81f7&label=) |
-
-## Activity
-
-<div align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ScholarReed&show_icons=true&include_all_commits=true&count_private=true&bg_color=00000000&title_color=2f81f7&text_color=8b949e&icon_color=2f81f7&hide_border=true" />
-  <img height="170" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ScholarReed&layout=compact&langs_count=8&bg_color=00000000&title_color=2f81f7&text_color=8b949e&hide_border=true" />
-</div>
+## Contributions
 
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
-
-<br />
 
 <div align="center">
   <picture>

@@ -13,6 +13,18 @@ and a growing pile of automation and AI tooling in between.
 
 <br />
 
+## Latest: SayGo
+
+<a href="https://github.com/ScholarReed/SayGo">
+  <img src="https://raw.githubusercontent.com/ScholarReed/SayGo/main/Resources/Screenshots/home-en.jpg" alt="SayGo running a spoken command on macOS" />
+</a>
+
+[**SayGo**](https://github.com/ScholarReed/SayGo) is a native macOS app I wrote in Swift. You talk, it works out whether you
+gave the computer a command, and hands it to Skydive to do the clicking. Every step and screen shows up as it happens,
+and Claude Code or Codex can send it tasks over MCP. Offline speech and intent models are built in.
+
+[Source](https://github.com/ScholarReed/SayGo) · [Download for macOS](https://github.com/ScholarReed/SayGo/releases/latest) · [中文介绍](https://github.com/ScholarReed/SayGo/blob/main/README.md)
+
 ## What I work on
 
 I build the unglamorous half of products: authentication and authorization, admin panels,
@@ -24,6 +36,7 @@ here started as something I needed myself and then turned out to be worth cleani
 | **Backend** | Spring Boot services, JWT auth, MyBatis-Plus, request/response interception and audit logging |
 | **Frontend** | Vue 3 with `script setup`, TypeScript, Vite, Element Plus admin UIs |
 | **Platform** | Docker Compose deployments, GitHub Actions, Linux hosts, reverse proxies |
+| **macOS apps** | Native SwiftUI apps: voice control, Accessibility automation, MCP servers, notarized releases with signed updates |
 | **AI tooling** | LLM gateways and request monitoring — cost tracking, stream aggregation, alerting |
 | **Learning tools** | Phonetics, vocabulary and typing drills for English learners |
 
@@ -36,6 +49,7 @@ here started as something I needed myself and then turned out to be worth cleani
 ![Spring Security](https://img.shields.io/badge/Spring%20Security-161b22?style=flat-square&logo=springsecurity&logoColor=white)
 ![MyBatis](https://img.shields.io/badge/MyBatis-161b22?style=flat-square&logo=mybatis&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET%208-161b22?style=flat-square&logo=dotnet&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-161b22?style=flat-square&logo=swift&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=white)
 
 **Frontend**

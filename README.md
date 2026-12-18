@@ -60,6 +60,7 @@ here started as something I needed myself and then turned out to be worth cleani
 ## Contributions
 
 <!--START_SECTION:activity-->
+1. 🚀 Published release [SayGo 2.0.0](https://github.com/ScholarReed/SayGo/releases/tag/v2.0.0) in [ScholarReed/SayGo](https://github.com/ScholarReed/SayGo)
 <!--END_SECTION:activity-->
 
 <div align="center">

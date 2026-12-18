@@ -13,18 +13,6 @@ and a growing pile of automation and AI tooling in between.
 
 <br />
 
-## Latest: SayGo
-
-<a href="https://github.com/ScholarReed/SayGo">
-  <img src="https://raw.githubusercontent.com/ScholarReed/SayGo/main/Resources/Screenshots/home-en.jpg" alt="SayGo running a spoken command on macOS" />
-</a>
-
-[**SayGo**](https://github.com/ScholarReed/SayGo) is a native macOS app I wrote in Swift. You talk, it works out whether you
-gave the computer a command, and hands it to Skydive to do the clicking. Every step and screen shows up as it happens,
-and Claude Code or Codex can send it tasks over MCP. Offline speech and intent models are built in.
-
-[Source](https://github.com/ScholarReed/SayGo) · [Download for macOS](https://github.com/ScholarReed/SayGo/releases/latest) · [中文介绍](https://github.com/ScholarReed/SayGo/blob/main/README.md)
-
 ## What I work on
 
 I build the unglamorous half of products: authentication and authorization, admin panels,

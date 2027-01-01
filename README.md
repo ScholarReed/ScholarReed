@@ -60,7 +60,7 @@ here started as something I needed myself and then turned out to be worth cleani
 ## Contributions
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [SayGo 2.0.0](https://github.com/ScholarReed/SayGo/releases/tag/v2.0.0) in [ScholarReed/SayGo](https://github.com/ScholarReed/SayGo)
+1. 🚀 Published release [Rotor 0.9.14](https://github.com/ScholarReed/workbench-releases/releases/tag/v0.9.14) in [ScholarReed/workbench-releases](https://github.com/ScholarReed/workbench-releases)
 <!--END_SECTION:activity-->
 
 <div align="center">
